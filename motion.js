@@ -1,5 +1,3 @@
-// Public studio contact address. Mailto fallback until a form endpoint is configured.
-const contactEmail = 'mnrostudios@gmail.com';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 if (!reduced.matches && 'IntersectionObserver' in window) {
   document.documentElement.classList.add('motion');
@@ -13,18 +11,20 @@ if (!reduced.matches && 'IntersectionObserver' in window) {
 }
 const form = document.querySelector('#contact-form');
 if (form) {
-  const status = document.querySelector('#status');
-  document.querySelector("#contact-action").type = "submit";
-  if (contactEmail) {
-    document.querySelector('#contact-action').textContent = 'Open email draft';
-    document.querySelector('#contact-note').textContent = 'Opens your email app with your enquiry. You will need to send it yourself.';
-  }
-  form.addEventListener('submit', async event => {
-    event.preventDefault();
-    const data = new FormData(form);
-    const body = `Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`;
-    if (contactEmail) { location.href = `mailto:${contactEmail}?subject=${encodeURIComponent('MONRO — Project enquiry')}&body=${encodeURIComponent(body)}`; status.textContent = 'Email draft requested. Please send it from your email app.'; return; }
-    try { await navigator.clipboard.writeText(body); status.textContent = 'Enquiry copied. No message has been sent.'; }
-    catch { status.textContent = 'Copy unavailable. Please copy your details manually.'; }
-  });
+ const button = document.querySelector('#contact-action');
+ const status = document.querySelector('#status');
+ form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (button.disabled) return;
+  button.disabled = true; button.textContent = 'Sending…';
+  form.setAttribute('aria-busy','true'); status.textContent = '';
+  try {
+   const response = await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+   const result = await response.json();
+   if (!response.ok || result.ok === false || result.errors?.length) throw new Error(response.status === 429 ? 'Too many requests. Please wait and try again.' : 'We could not send your enquiry. Please try again or email us directly.');
+   form.reset(); status.textContent = 'Thank you. Your enquiry has been submitted.'; status.dataset.state='success';
+  } catch(error) {
+   status.textContent = error.message === 'Too many requests. Please wait and try again.' ? error.message : 'Unable to confirm submission. Please try again or email mnrostudios@gmail.com.'; status.dataset.state='error';
+  } finally {button.disabled=false;button.textContent='Send enquiry';form.removeAttribute('aria-busy');}
+ });
 }
