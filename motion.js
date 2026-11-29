@@ -1,5 +1,5 @@
-// Set this to your verified studio email before launch. Blank keeps enquiries local.
-const contactEmail = '';
+// Public studio contact address. Mailto fallback until a form endpoint is configured.
+const contactEmail = 'mnrostudios@gmail.com';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 if (!reduced.matches && 'IntersectionObserver' in window) {
   document.documentElement.classList.add('motion');
