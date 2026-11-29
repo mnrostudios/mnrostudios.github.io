@@ -16,7 +16,7 @@ if (form) {
   const status = document.querySelector('#status');
   document.querySelector("#contact-action").type = "submit";
   if (contactEmail) {
-    document.querySelector('#contact-action').textContent = 'Open email draft ↗';
+    document.querySelector('#contact-action').textContent = 'Open email draft';
     document.querySelector('#contact-note').textContent = 'Opens your email app with your enquiry. You will need to send it yourself.';
   }
   form.addEventListener('submit', async event => {
