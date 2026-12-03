@@ -1,7 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mnro.com.es/</loc></url>
-  <url><loc>https://mnro.com.es/es/</loc></url>
-  <url><loc>https://mnro.com.es/contact/</loc></url>
-  <url><loc>https://mnro.com.es/es/contacto/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mnro.com.es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/services/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/services/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/servicios/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/services/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/services/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/diseno-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/web-design/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/diseno-web/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/diseno-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/web-design/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/ui-ux-design/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/ui-ux-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/diseno-ux-ui/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/ui-ux-design/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/diseno-ux-ui/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/ui-ux-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/diseno-ux-ui/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/ui-ux-design/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/digital-product-design/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/digital-product-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/diseno-producto-digital/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/digital-product-design/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/diseno-producto-digital/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/digital-product-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/diseno-producto-digital/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/digital-product-design/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/branding/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/branding/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/branding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/branding/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/branding/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/branding/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/branding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/branding/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/creative-direction/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/creative-direction/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/direccion-creativa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/creative-direction/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/direccion-creativa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/creative-direction/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/direccion-creativa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/creative-direction/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/lab/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/lab/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/lab/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/lab/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/lab/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/lab/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/contact/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/contact/"/>
+  </url>
 </urlset>
