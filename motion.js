@@ -34,3 +34,11 @@ if (form) {
   } finally {button.disabled=false;button.textContent=messages.send;form.removeAttribute('aria-busy');}
  });
 }
+
+// Activate new artwork only after a successful asset load.
+const chromeHero = document.querySelector('#main > .hero');
+if (chromeHero) {
+  const chromeArt = new Image();
+  chromeArt.onload = () => chromeHero.classList.add('chrome-ready');
+  chromeArt.src = '/assets/mnro-hero.webp';
+}
