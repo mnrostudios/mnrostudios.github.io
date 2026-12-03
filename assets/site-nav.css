@@ -81,3 +81,12 @@ body .header,body.preview-page .header{background:#191a17}
 .contact-details address{font-style:normal;color:var(--stone);line-height:1.6}
 .contact-details .contact-person{display:block;color:var(--stone);font-size:14px;margin-top:3px}
 @media(max-width:760px){.preview-page .faq summary{min-height:60px;padding:18px 2px;gap:12px}.preview-page .faq details>p{padding:0 12px 20px 2px;font-size:15px}.contact-details{margin-top:20px}}
+
+/* Solid sticky header and stable FAQ painting on desktop and mobile. */
+body .header,body.preview-page .header{background:#191a17}
+.preview-page .faq,.preview-page .faq details,.preview-page .faq summary,.preview-page .faq .faq-question,.preview-page .faq details>p{transform:none;clip-path:none;mask-image:none;animation:none;transition:none;content-visibility:visible}
+.preview-page .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-width:0}
+.preview-page .faq summary .faq-question{flex:1;min-width:0}
+.preview-page .faq summary::after{flex:0 0 24px}
+.preview-page .faq details>p{box-sizing:border-box;overflow-wrap:anywhere}
+@media(max-width:760px){.preview-page .faq summary{gap:12px}}
