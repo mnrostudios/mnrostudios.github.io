@@ -53,3 +53,31 @@ body .header .service-menu-panel{position:static;transform:none;width:auto;margi
 }
 @media(max-width:480px){.preview-page .related-services{grid-template-columns:1fr}.preview-page .p-grid>.service-card{min-height:0}.site-footer .footer-group a{font-size:13px}.breadcrumbs{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.service-card,.services-menu>summary:after{transition:none!important}}
+
+/* Rendering and contact refinement: keep FAQ in normal document flow. */
+body .header,body.preview-page .header{background:#191a17}
+.preview-page main{overflow:visible}
+.preview-page .faq{display:block;width:100%;max-width:850px;margin:0 auto;position:relative;isolation:isolate}
+.preview-page .faq details{display:block;width:100%;padding:0;margin:0;border:0;border-top:1px solid #ffffff24;background:transparent;overflow:visible;position:static}
+.preview-page .faq details:last-child{border-bottom:1px solid #ffffff24}
+.preview-page .faq summary{display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center;gap:16px;box-sizing:border-box;width:100%;min-height:72px;margin:0;padding:23px 4px;list-style:none;border:0;background:transparent;color:var(--bone);font:700 clamp(18px,2vw,25px)/1.35 'Space Grotesk',Arial,sans-serif;cursor:pointer;overflow:visible;position:static}
+.preview-page .faq summary::-webkit-details-marker{display:none}
+.preview-page .faq summary::marker{content:""}
+.preview-page .faq summary .faq-question{display:block;min-width:0;overflow-wrap:anywhere}
+.preview-page .faq summary::after{content:"+";display:block;width:24px;text-align:center;line-height:1;color:var(--cta-lime);font-size:24px;position:static}
+.preview-page .faq details[open] summary::after{content:"−"}
+.preview-page .faq summary:focus{outline:none}
+.preview-page .faq summary:focus-visible{outline:2px solid var(--cta-lime);outline-offset:-3px}
+.preview-page .faq details>p{display:block;width:100%;max-width:68ch;margin:0;padding:0 40px 24px 4px;color:var(--stone);font:400 16px/1.65 Inter,Arial,sans-serif;overflow:visible;position:static}
+.preview-page .faq details:not([open])>p{display:none}
+.site-footer .footer-contact{display:grid;gap:7px;margin-top:12px;font-size:13px;line-height:1.55}
+.site-footer .footer-contact a{width:fit-content;overflow-wrap:anywhere}
+.site-footer .footer-contact address{font-style:normal;color:var(--stone)}
+.site-footer .footer-contact a:hover,.contact-details a:hover{color:var(--cta-lime)}
+.contact-details{display:grid;gap:17px;margin:26px 0 0;max-width:480px}
+.contact-details .contact-item{border-top:1px solid #ffffff25;padding-top:13px}
+.contact-details .contact-label{display:block;margin-bottom:5px;font:400 11px/1.5 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--cta-lime)}
+.contact-details a{display:inline-block;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.contact-details address{font-style:normal;color:var(--stone);line-height:1.6}
+.contact-details .contact-person{display:block;color:var(--stone);font-size:14px;margin-top:3px}
+@media(max-width:760px){.preview-page .faq summary{min-height:60px;padding:18px 2px;gap:12px}.preview-page .faq details>p{padding:0 12px 20px 2px;font-size:15px}.contact-details{margin-top:20px}}
