@@ -74,8 +74,8 @@ html[lang="es-ES"] #main>.hero h1{font-size:clamp(42px,min(5.7vw,9.5svh),90px)}
   #main>.hero .intro{margin:12px 0 16px;line-height:1.45}
 }
 
-/* Optional chrome/acid hero sculpture. Original art stays as fallback until the new asset loads. */
-#main>.hero.chrome-ready .art::after{background-image:url('/assets/mnro-hero.webp');width:min(65vw,calc(100svh - 100px),900px);right:1%;animation:chrome-float 12s ease-in-out infinite;transform-origin:center;filter:drop-shadow(0 20px 50px #d9fc5016)}
+/* Chrome and acid homepage sculpture — no JavaScript activation required. */
+#main>.hero .art::after{background-image:url('/assets/mnro-hero.webp?v=2');width:min(65vw,calc(100svh - 100px),900px);right:1%;animation:chrome-float 12s ease-in-out infinite;transform-origin:center;filter:drop-shadow(0 20px 50px #d9fc5016)}
 @keyframes chrome-float{0%,100%{transform:translate(var(--art-x,0px),calc(-50% + var(--shift,0px) + var(--art-y,0px))) rotate(-3deg)}50%{transform:translate(var(--art-x,0px),calc(-50% + var(--shift,0px) + var(--art-y,0px) - 16px)) rotate(3deg)}}
-@media(max-width:760px){#main>.hero.chrome-ready .art::after{width:min(105vw,640px);right:-35%;opacity:.8}}
-@media(prefers-reduced-motion:reduce){#main>.hero.chrome-ready .art::after{animation:none!important;transform:translateY(-50%)!important}}
+@media(max-width:760px){#main>.hero .art::after{width:min(105vw,640px);right:-35%;opacity:.8}}
+@media(prefers-reduced-motion:reduce){#main>.hero .art::after{animation:none!important;transform:translateY(-50%)!important}}
