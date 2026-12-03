@@ -148,3 +148,18 @@ html[lang="es-ES"] #main>.hero h1{font-size:clamp(42px,min(6.6vw,11svh),106px)}
 @media(prefers-reduced-motion:reduce){
   #main>.hero .art::after{animation:none!important;transform:translateY(-50%)!important}
 }
+
+/* Refined interactive palette — original Acid remains for brand artwork and display typography. */
+:root{--cta-lime:#9FC52B;--cta-lime-hover:#B8D83E}
+.button{background:var(--cta-lime);border-color:var(--cta-lime);color:var(--ink)}
+.button:not(:disabled):hover{background:var(--cta-lime-hover);border-color:var(--cta-lime-hover);color:var(--ink);box-shadow:0 8px 28px #9fc52b25}
+#main>.hero .button{box-shadow:0 0 28px #9fc52b24}
+#main>.hero .button:hover{box-shadow:0 0 36px #9fc52b40}
+nav .lang-switch,.email-link:hover,#main>.hero .hero-index{color:var(--cta-lime)}
+nav .lang-switch:hover{color:var(--cta-lime-hover)}
+.dot{background:var(--cta-lime)}
+#main>.hero .eyebrow .dot{box-shadow:0 0 15px #9fc52b66}
+#main>.hero .scroll{border-color:#9fc52b50}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline-color:var(--cta-lime)}
+.studio :focus-visible{outline-color:var(--ink)}
+.contact-panel input:focus,.contact-panel textarea:focus{border-color:var(--cta-lime)}
