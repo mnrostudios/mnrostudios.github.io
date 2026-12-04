@@ -1,0 +1,33 @@
+/* MNRO NETWORK — same visual language, independent specialist model. */
+.network-teaser{padding:clamp(60px,8vw,120px) var(--pad);background:var(--ink);color:var(--bone);border-block:1px solid #ffffff24}
+.network-teaser h2{font-size:clamp(38px,6vw,86px);line-height:.98;margin:16px 0 25px;max-width:950px}
+.network-teaser h2 em{color:var(--lime)}
+.network-teaser .nt-copy{max-width:690px;color:var(--stone);font-size:clamp(16px,1.5vw,20px)}
+.network-teaser .nt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#ffffff24;border:1px solid #ffffff24;margin:32px 0}
+.network-teaser .nt-card{padding:clamp(20px,3vw,38px);background:var(--ink)}
+.network-teaser .nt-card h3{font:700 clamp(21px,2.4vw,32px)/1.12 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:12px 0}
+.network-teaser .nt-card p{color:var(--stone);font-size:15px;margin:0}
+.network-teaser .nt-card .number{font:12px 'IBM Plex Mono',monospace;color:var(--cta-lime)}
+.network-teaser .eyebrow{color:var(--cta-lime)}
+.network-page .p-hero{min-height:min(680px,calc(100svh - 90px))}
+.network-page .p-hero h1{font-size:clamp(40px,min(6.7vw,10svh),98px)}
+.network-page .network-map{position:relative;display:grid;place-items:center;min-height:320px;aspect-ratio:1.12;background:radial-gradient(ellipse at center,#363d1e,#151713 70%);border:1px solid #d9fc5030;overflow:hidden}
+.network-page .network-map svg{width:100%;height:auto;max-height:510px;display:block}
+.network-page .network-map .orbit-dot{animation:network-pulse 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes network-pulse{0%,100%{opacity:.55;transform:scale(.85)}50%{opacity:1;transform:scale(1.25)}}
+.network-page .network-map .node-label{font:11px 'IBM Plex Mono',monospace;fill:#f3f2ec;letter-spacing:.03em}
+.network-page .network-map .center-label{font:700 33px 'Space Grotesk',sans-serif;fill:#191a17;letter-spacing:-.06em}
+.network-page .network-map .center-sub{font:9px 'IBM Plex Mono',monospace;fill:#191a17}
+.network-page .network-scope{border:1px solid #191a1730;padding:24px;margin-top:24px;max-width:850px}
+.network-page .network-scope h3{font-size:20px;margin:0 0 10px}
+.network-page .network-scope p{margin:0;color:#484b42}
+.network-page .p-card ul{padding-left:17px;font-size:15px;line-height:1.7;margin-bottom:0}
+.network-page .p-card li+li{margin-top:5px}
+.network-page .network-countries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#191a1730;border:1px solid #191a1730;margin:28px 0}
+.network-page .network-countries article{background:var(--bone);padding:clamp(24px,4vw,48px)}
+.network-page .network-countries h3{font-size:clamp(28px,4vw,52px);line-height:1;margin:10px 0 18px;letter-spacing:-.06em}
+.network-page .network-countries p{margin:0}
+@media(min-width:761px) and (max-width:1050px){body .header .site-nav{gap:clamp(12px,2vw,24px)}}
+@media(max-width:850px){.network-page .network-map{aspect-ratio:1.4;min-height:250px}.network-page .p-hero h1{font-size:clamp(40px,8vw,76px)}.network-teaser .nt-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.network-page .network-countries{grid-template-columns:1fr}.network-page .network-map{min-height:240px;aspect-ratio:1.08}.network-page .network-map .node-label{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.network-page .network-map .orbit-dot{animation:none}}
