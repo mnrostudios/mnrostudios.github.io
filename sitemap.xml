@@ -108,4 +108,16 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/contacto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/contact/"/>
   </url>
+  <url>
+    <loc>https://mnro.com.es/network/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/network/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/red/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/network/"/>
+  </url>
+  <url>
+    <loc>https://mnro.com.es/es/red/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mnro.com.es/network/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mnro.com.es/es/red/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mnro.com.es/network/"/>
+  </url>
 </urlset>
